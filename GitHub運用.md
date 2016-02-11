@@ -2,15 +2,13 @@
 
 
 **masterブランチ**
-
 ・masterブランチは「常に正常」という状態を作る。<br>
 ・masterブランチはいつでもissueブランチ（ローカルブランチ）にmergeすることが可能。<br>
-・masterブランチへ直接Pushは絶対しない<br>
+・masterブランチへ直接のPushは絶対しない<br>
 
 
 **issueブランチ（ローカルブランチ）**
-
-・開発者はissue単位で、masterブランチから派生(checkout)したissueブランチを作成し、作業する。<br>
+・issue単位で、masterブランチから派生(checkout)したissueブランチを作成し、作業する。<br>
 ・ブランチ名はissueの種別（タグ）に応じて、下記の規則とする。<br>
 
 ```
