@@ -1,4 +1,4 @@
-GitHub-Flow
+**GitHub-Flow**<br>
 http://qiita.com/tbpgr/items/4ff76ef35c4ff0ec8314
 
 **masterブランチ**
