@@ -1,13 +1,13 @@
 **GitHub-Flow**<br>
 http://qiita.com/tbpgr/items/4ff76ef35c4ff0ec8314
 
-**masterブランチ**
+**masterブランチ**<br>
 ・masterブランチは「常に正常」という状態を作る。<br>
 ・masterブランチはいつでもissueブランチ（ローカルブランチ）にmergeすることが可能。<br>
 ・masterブランチへ直接のPushは絶対しない<br>
 
 
-**issueブランチ（ローカルブランチ）**
+**issueブランチ（ローカルブランチ）**<br>
 ・issue単位で、masterブランチから派生(checkout)したissueブランチを作成し、作業する。<br>
 ・ブランチ名はissueの種別（タグ）に応じて、下記の規則とする。<br>
 
@@ -41,7 +41,6 @@ $ git push
 Pull Request
 ```
 
-**Pull Request**
-
+**Pull Request**<br>
 ・issueブランチをmasterにマージしても良いと判断したら、Pull Requestを作成する。<br>
 ・Pull Request後、レビューを行い、masterにマージ、または再修正依頼を行う。
