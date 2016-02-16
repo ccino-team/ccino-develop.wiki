@@ -1,4 +1,4 @@
-**GitHubのissueのラベル**
+**GitHub issueのラベル**
 ```
 ・duplicate 重複,複製
 ・bug バグ
