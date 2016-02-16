@@ -1,5 +1,5 @@
-[GitHub-Flow](http://qiita.com/tbpgr/items/4ff76ef35c4ff0ec8314)
-
+GitHub-Flow
+http://qiita.com/tbpgr/items/4ff76ef35c4ff0ec8314
 
 **masterブランチ**
 ・masterブランチは「常に正常」という状態を作る。<br>
